@@ -1,0 +1,13 @@
+--- st.c
++++ st.c
+@@ -1360,9 +1755,8 @@ tsetdirt(int top, int bot)
+ {
+ 	int i;
+ 
+-	if (term.row <= 0)
++	if (term.row < 1)
+ 		return;
+-
+ 	LIMIT(top, 0, term.row-1);
+ 	LIMIT(bot, 0, term.row-1);
+ 
