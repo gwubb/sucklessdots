@@ -1,0 +1,12 @@
+/usr/libexec/xdg-desktop-portal-gtk -r &
+/usr/libexec/xdg-document-portal -r &
+/usr/libexec/flatpak-portal --no-idle-exit -r &
+sh -c 'sleep 5;exec /usr/libexec/xdg-desktop-portal -r' &
+sh -c 'sleep 5;exec /usr/libexec/xdg-desktop-portal-wlr -r' &
+
+wlclock &
+xrdb -merge ~/.Xresources &
+wawa ~/wallpapers/tartan/wallpaper11.png &
+mako &
+fctix5 -d &
+

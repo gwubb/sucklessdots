@@ -1,0 +1,130 @@
+<?xml version="1.0"?>
+<labwc_config>
+
+  <theme>
+    <name>blackmetal</name>
+    <cornerRadius>0</cornerRadius>
+    <dropShadows>yes</dropShadows>
+  </theme>
+
+  <core>
+    <gap>12</gap>
+  </core>
+
+  <windowSwitcher>
+    <osd style="classic" />
+    <fields>
+      <field content="custom" format="%15i" width="100%" />
+    </fields>
+  </windowSwitcher>
+
+  <windowRules>
+    <windowRule identifier="*">
+      <action name="SetDecorations" decorations="border"/>
+    </windowRule>
+    <windowRule title="wlclock" skipWindowSwitcher="yes">
+      <action name="MoveTo">
+        <x>12</x>
+        <y>12</y>
+      </action>
+      <action name="ToggleOmnipresent" />
+      <action name="ToggleAlwaysOnBottom"/>
+    </windowRule>
+  </windowRules>
+
+  <desktops>
+    <number>1</number>
+    <names>
+      <name>1</name>
+      <name>2</name>
+      <name>3</name>
+      <name>4</name>
+    </names>
+  </desktops>
+
+  <keyboard>
+    <default/>
+
+    <!-- Terminal -->
+    <keybind key="A-Return">
+      <action name="Execute" command="foot"/>
+    </keybind>
+
+    <!-- Lock screen -->
+    <keybind key="W-l">
+      <action name="Execute" command="swaylock -f"/>
+    </keybind>
+
+    <!-- Volume down -->
+    <keybind key="F8">
+      <action name="Execute"
+              command="pactl set-sink-volume @DEFAULT_SINK@ -5%"/>
+    </keybind>
+
+    <!-- Volume up -->
+    <keybind key="F9">
+      <action name="Execute"
+              command="pactl set-sink-volume @DEFAULT_SINK@ +5%"/>
+    </keybind>
+
+    <!-- Screenshot -->
+    <keybind key="F7">
+      <action name="Execute" command="screenshot"/>
+    </keybind>
+
+    <!-- Hide cursor -->
+    <keybind key="A-W-h">
+      <action name="HideCursor"/>
+    </keybind>
+
+    <!-- Swclock -->
+    <keybind key="F2">
+      <action name="Execute" command="swclock"/>
+    </keybind>
+    
+    <!-- Kill swclock -->
+    <keybind key="C-F2">
+      <action name="Execute" command="pkill swclock"/>
+    </keybind>
+
+    <!-- Workspace right -->
+    <keybind key="C-Right">
+      <action name="GoToDesktop" to="right"/>
+    </keybind>
+
+    <!-- Workspace left -->
+    <keybind key="C-left">
+      <action name="GoToDesktop" to="left"/>
+    </keybind>
+
+    <!-- Menu -->
+    <keybind key="A-space">
+      <action name="execute" command="wmenu-run"/>
+    </keybind>
+
+    <!-- Kill -->
+    <keybind key="A-q">
+      <action name="kill"/>
+    </keybind>
+
+    <!-- Exit -->
+    <keybind key="W-S-q">
+      <action name="exit"/>
+    </keybind>
+
+    <!-- Alt Tab -->
+    <keybind key="A-Tab">
+      <action name="NextWindow"/>
+    </keybind>
+
+  </keyboard>
+  
+  <libinput>
+    <device category="touchpad">
+      <naturalScroll>yes</naturalScroll>
+      <pointerSpeed>0.15</pointerSpeed>
+      <accelProfile>adaptive</accelProfile>
+    </device>
+  </libinput>
+
+</labwc_config>
