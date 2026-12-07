@@ -1,0 +1,112 @@
+{
+  FrameBorderColor = "#b6b6b3";
+  FTitleColor = "#ebd6bf";
+  ScreenCaptureKey = "Shift+Mod1+3";
+  MenuDisabledColor = "#5e5e5e";
+  IconTitleBack = "#241c17";
+  PixmapPath = (
+    "/home/gwubb/GNUstep/Library/WindowMaker/Pixmaps",
+    "/home/gwubb/GNUstep/Library/WindowMaker/Backgrounds",
+    "/home/gwubb/GNUstep/Library/WindowMaker/CachedPixmaps",
+    "~/pixmaps",
+    "/usr/share/WindowMaker/Pixmaps",
+    "/usr/share/WindowMaker/Backgrounds",
+    "/usr/share/pixmaps"
+  );
+  FTitleBack = (
+    tvgradient,
+    "~/GNUstep/Library/WindowMaker/Themes/life_after_death.themed/map.png",
+    128,
+    "#2e1f16",
+    "#140c09"
+  );
+  ClipTitleFont = "lucidux sans:pixelsize=12";
+  OpaqueMove = NO;
+  IconTitleFont = "lucidux sans:pixelsize=12";
+  MenuTextBack = (
+    thgradient,
+    "~/GNUstep/Library/WindowMaker/Themes/life_after_death.themed/map.png",
+    128,
+    "#3d3028",
+    "#14100e"
+  );
+  LargeDisplayFont = "sans serif-24:slant=0:weight=200:width=100:pixelsize=24";
+  PartialCaptureKey = "Shift+Mod1+4";
+  CenterKey = None;
+  IconTitleColor = "#d1c2b0";
+  TitleJustify = right;
+  SingleClickLaunch = YES;
+  MenuTextColor = "#dacec3";
+  IconBack = (
+    tdgradient,
+    "~/GNUstep/Library/WindowMaker/Themes/life_after_death.themed/map.png",
+    128,
+    "#2e2017",
+    "#140c09"
+  );
+  MenuTitleColor = "#ebd8c5";
+  AntialiasedText = YES;
+  MenuTitleFont = "sans serif:slant=0:weight=200:width=100:pixelsize=15";
+  WindowTitleExtendSpace = "-1";
+  MoveTo6to12Head = None;
+  DbClickFullScreen = NO;
+  IconSize = 72;
+  IconPosition = trv;
+  MenuTextFont = "lucidux sans:pixelsize=14";
+  WorkspaceBack = (
+    tpixmap,
+    "~/GNUstep/Library/WindowMaker/Themes/life_after_death.themed/Life-After-Death-5.JPG",
+    "#4a4a4a"
+  );
+  HighlightTextColor = "#edc09d";
+  MenuTitleBack = (
+    tvgradient,
+    "~/GNUstep/Library/WindowMaker/Themes/life_after_death.themed/map.png",
+    128,
+    "#78451f",
+    "#663516"
+  );
+  EnforceIconMargin = NO;
+  MouseWheelAction = SwitchWorkspaces;
+  AutoArrangeIcons = YES;
+  ClipTitleColor = "#d0c1b0";
+  MoveTo12to6Head = None;
+  CloseKey = "Mod1+Q";
+  FrameFocusedBorderColor = "#b6b6b3";
+  HighlightColor = "#292620";
+  WindowTitleFont = "sans serif:slant=0:weight=200:width=100:pixelsize=14";
+  WindowPlaceOrigin = (285, 0);
+  CClipTitleColor = "#e5e5e5";
+  MenuStyle = flat;
+  ResizebarBack = (mvgradient, "#1f1f1f", "#2e2926", "#140f0d");
+  IconPath = (
+    "/home/gwubb/GNUstep/Library/Icons",
+    "/home/gwubb/GNUstep/Library/WindowMaker/Pixmaps",
+    "/home/gwubb/GNUstep/Library/WindowMaker/CachedPixmaps",
+    "~/pixmaps",
+    "/usr/share/WindowMaker/Icons",
+    "/usr/share/WindowMaker/Pixmaps",
+    "/usr/share/pixmaps"
+  );
+  DisplayFont = "-*-helvetica-bold-r-normal-*-12-*-*-*-*-*-*-*";
+  PTitleBack = (
+    tvgradient,
+    "~/GNUstep/Library/WindowMaker/Themes/life_after_death.themed/map.png",
+    128,
+    "#5e3d24",
+    "#5e3d29"
+  );
+  MenuTextExtendSpace = "-1";
+  UTitleColor = "#949494";
+  UTitleBack = (
+    tvgradient,
+    "~/GNUstep/Library/WindowMaker/Themes/life_after_death.themed/map.png",
+    128,
+    "#703f1a",
+    "#5e2e12"
+  );
+  PTitleColor = "#949494";
+  CloseRootMenuByLeftOrRightMouseClick = NO;
+  MenuTitleExtendSpace = "-1";
+  FrameSelectedBorderColor = "#ffffff";
+}

@@ -1,0 +1,18 @@
+{
+  xterm.XTerm = {
+    Icon = xterm.XTerm.xpm;
+  };
+  audacious.Audacious = {
+    Icon = audacious.Audacious.xpm;
+  };
+  librewolf.Librewolf = {
+    Icon = librewolf.Librewolf.xpm;
+  };
+  Discord = {
+    SharedAppIcon = Yes;
+    NoTitlebar = No;
+    IgnoreHideApps = No;
+    NoResizebar = No;
+    KeepOnTop = No;
+  };
+}

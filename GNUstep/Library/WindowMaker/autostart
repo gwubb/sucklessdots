@@ -1,0 +1,29 @@
+#!/bin/sh
+#
+# Place applications to be executed when WindowMaker is started here.
+# This should only be used for non-X applications or applications that
+# do not support session management. Other applications should be restarted
+# by the WindowMaker session restoring mechanism. For that, you should
+# either set SaveSessionOnExit=YES or select "Save Session" in the Workspace
+# submenu of the root menu when all applications you want started are
+# running.
+#
+# WindowMaker will wait until this script finishes, so if you run any
+# commands that take long to execute (like a xterm), put a ``&'' in the
+# end of the command line.
+#
+# This file must be executable.
+#
+xset m 20/10 4
+wmpulsemixer -w &
+wmclock &
+wmbattery &
+wmcpuwatch &
+wmsystemtray &
+setxkbmap jp -option ctrl:nocaps > /dev/null &
+fcitx5 -d &
+dunst &
+nm-applet > /dev/null &
+xrdb -merge "$HOME/.Xresources" &
+picom --config ~/.config/picom/picom.conf &
+xwallpaper --tile ~/GNUstep/Library/WindowMaker/Themes/life_after_death.themed/Life-After-Death-5.JPG &
